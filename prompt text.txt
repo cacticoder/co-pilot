@@ -1,0 +1,1 @@
+Follow @GEMINI.md and execute @implementation_plan.md phase by phase. Start with Phase 1 (scaffold, provider interfaces, Mock Mode streaming API, and unit test setup), verify with `npm test` and `npm run build`, then pause for my review before starting Phase 2.

@@ -1,0 +1,12 @@
+confident and direct
+Balanced
+Fast Live Call
+Groq Whisper
+Google-first Cascase (check)
+
+Key	Action in Stealth Mode
+Alt + T	Toggle Stealth Teleprompter on or off
+Esc	Immediately return to full split-pane view
+Ctrl/Cmd + Space	Generate a new answer from the latest transcript
+[ / ]	Shrink or enlarge teleprompter font size
+Up / Down	Scroll talking points smoothly without reaching for the mouse
